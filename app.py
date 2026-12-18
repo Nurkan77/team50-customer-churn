@@ -47,3 +47,10 @@ if submitted:
     st.caption('This is a prediction, not a guaranteed outcome.')
 
 st.caption('Team 50 · Model: KNN (k = 5) · Source: UCI Iranian Churn dataset')
+
+
+st.divider()
+st.subheader('Our Team')
+st.markdown('**Mukhtarbek Daniyal** — Exploratory data analysis and model comparison')
+st.markdown('**Idakhan Akzhol** — Dataset and model review, evaluation, and presentation')
+st.markdown('**Khandilda Nurassyl** — Report lead, results interpretation, and error analysis')
