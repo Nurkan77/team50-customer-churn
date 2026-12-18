@@ -5,18 +5,18 @@ import streamlit as st
 
 st.set_page_config(page_title='Customer Churn Predictor · Team 50', page_icon='📡', layout='wide')
 st.markdown('''<style>
-.stApp {background:#eff6f5;color:#1a3442} .block-container {max-width:1060px;padding-top:3rem;padding-bottom:2rem}
-.hero {border-radius:22px;padding:34px 38px;background:linear-gradient(115deg,#102a3f 0%,#174454 68%,#307f79 100%);color:white;margin-bottom:16px;position:relative;overflow:hidden}
-.eyebrow {font-size:11px;letter-spacing:0.2em;font-weight:800;color:#a7eee0;text-transform:uppercase;margin-bottom:12px}
-.hero h1 {font-size:clamp(2rem,5vw,3rem);letter-spacing:-.045em;color:white;margin:0 0 10px;padding:0;line-height:1.05}
-.hero p {max-width:610px;color:#d9eded;font-size:16px;margin:0;line-height:1.55}.hero-art {position:absolute;right:6%;top:28%;font-size:78px;opacity:.24}
-.note {font-size:13px;color:#526b72;margin:0 0 18px} .section-title {font-size:19px;font-weight:750;margin:10px 0 0;color:#1c3845}
-.badge {display:inline-block;background:#dff3ee;color:#327c75;border-radius:9px;padding:7px 10px;font-size:12px;margin-right:8px}
-[data-testid="stTabs"] [data-baseweb="tab-list"] {gap:22px} [data-testid="stTabs"] [data-baseweb="tab"] {font-weight:650;color:#274450}
-[data-testid="stForm"], [data-testid="stVerticalBlockBorderWrapper"] > div {background:#fff;border:1px solid #dce9e7;border-radius:17px;padding:18px}
-[data-testid="stMetric"] {background:#fff;border:1px solid #dce9e7;border-radius:14px;padding:16px}
-.stButton > button[kind="primaryFormSubmit"], .stButton > button[kind="primary"] {background:#2d7971;color:white;border:0}
-.footer {border-top:1px solid #d6e4e2;margin-top:32px;padding-top:20px;color:#5b7479;font-size:13px;line-height:1.8}
+.stApp {background:#ffffff;color:#18181b} .block-container {max-width:960px;padding-top:3.5rem;padding-bottom:3rem}
+.hero {padding:12px 0 28px;border-bottom:1px solid #e4e4e7;margin-bottom:20px}
+.eyebrow {font-size:11px;letter-spacing:.16em;font-weight:700;color:#71717a;text-transform:uppercase;margin-bottom:16px}
+.hero h1 {font-size:clamp(2.3rem,5vw,3.4rem);letter-spacing:-.055em;color:#18181b;margin:0 0 12px;padding:0;line-height:1.1}
+.hero p {max-width:650px;color:#52525b;font-size:16px;margin:0;line-height:1.65}.hero-art {display:none}
+.note {font-size:13px;color:#71717a;margin:0 0 20px}.section-title {font-size:18px;font-weight:700;margin:12px 0 0;color:#27272a}
+.badge {display:inline-block;background:#f4f4f5;color:#52525b;border-radius:6px;padding:6px 9px;font-size:12px;margin-right:8px}
+[data-testid="stTabs"] [data-baseweb="tab-list"] {gap:24px;border-bottom:1px solid #e4e4e7} [data-testid="stTabs"] [data-baseweb="tab"] {font-weight:600;color:#3f3f46}
+[data-testid="stForm"], [data-testid="stVerticalBlockBorderWrapper"] > div {background:#fff;border:1px solid #e4e4e7;border-radius:10px;padding:18px}
+[data-testid="stMetric"] {background:#fafafa;border:1px solid #e4e4e7;border-radius:10px;padding:16px}
+.stButton > button[kind="primaryFormSubmit"], .stButton > button[kind="primary"] {background:#18181b;color:#fff;border:1px solid #18181b}
+.footer {border-top:1px solid #e4e4e7;margin-top:36px;padding-top:20px;color:#71717a;font-size:13px;line-height:1.8}
 </style>''', unsafe_allow_html=True)
 st.markdown('''<div class="hero"><div class="eyebrow">● &nbsp; INTRODUCTION TO MACHINE LEARNING &nbsp; / &nbsp; TEAM 50</div><h1>Customer Churn Predictor</h1><p>Explore how K-nearest neighbours predicts whether a telecom customer may leave, using the UCI Iranian Churn dataset.</p><div class="hero-art">📡</div></div><div class="note"><b>Educational demo</b> · Predictions are estimates, not guaranteed customer outcomes.</div>''', unsafe_allow_html=True)
 
