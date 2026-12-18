@@ -16,6 +16,10 @@ st.markdown('''<style>
 [data-testid="stForm"], [data-testid="stVerticalBlockBorderWrapper"] > div {background:#fff;border:1px solid #e4e4e7;border-radius:10px;padding:18px}
 [data-testid="stMetric"] {background:#fafafa;border:1px solid #e4e4e7;border-radius:10px;padding:16px}
 .stButton > button[kind="primaryFormSubmit"], .stButton > button[kind="primary"] {background:#18181b;color:#fff;border:1px solid #18181b}
+[data-testid="stForm"] label, [data-testid="stForm"] label *, [data-testid="stVerticalBlockBorderWrapper"] label, [data-testid="stVerticalBlockBorderWrapper"] label *,
+[data-testid="stRadio"] label, [data-testid="stRadio"] label *, [data-testid="stRadio"] legend, [data-testid="stRadio"] legend *,
+[data-testid="stMetric"], [data-testid="stMetric"] * {color:#18181b !important}
+[data-testid="stMetricDelta"] * {color:#3f3f46 !important}
 .footer {border-top:1px solid #e4e4e7;margin-top:36px;padding-top:20px;color:#71717a;font-size:13px;line-height:1.8}
 </style>''', unsafe_allow_html=True)
 st.markdown('''<div class="hero"><div class="eyebrow">● &nbsp; INTRODUCTION TO MACHINE LEARNING &nbsp; / &nbsp; TEAM 50</div><h1>Customer Churn Predictor</h1><p>Explore how K-nearest neighbours predicts whether a telecom customer may leave, using the UCI Iranian Churn dataset.</p><div class="hero-art">📡</div></div><div class="note"><b>Educational demo</b> · Predictions are estimates, not guaranteed customer outcomes.</div>''', unsafe_allow_html=True)
